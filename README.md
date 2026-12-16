@@ -52,7 +52,7 @@ The program loads small values with `movzx`, the doubleword with `mov eax, ...`,
 | `div_remainder` | 5 | 5 | SASM memory panel, output, and `rdx` register |
 | `signed_result` | -29 | -29 | SASM memory panel, output, and `rax` register |
 
-The debugger stopped before the final `xor eax, eax`. The screenshots show `r8 = 125`, `r9 = 8`, `rdx = 5`, `rax = -29`, and the six results in the memory panel and output. The source values and their stored copies still need direct inspection in the memory panel.
+The debugger stopped before the final `xor eax, eax`. The screenshots show `r8 = 125`, `r9 = 8`, `rdx = 5`, `rax = -29`, and the six results in the memory panel and output.
 
 ![First five arithmetic results in memory](docs/screenshots/memory-results-top.png)
 
