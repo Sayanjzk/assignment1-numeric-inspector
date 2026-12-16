@@ -1,0 +1,9 @@
+*.o
+*.obj
+*.lst
+*.map
+/numeric_inspector
+/build/
+
+.DS_Store
+Thumbs.db
