@@ -39,12 +39,12 @@ The program loads small values with `movzx`, the doubleword with `mov eax, ...`,
 
 | Memory variable | Expected | Actual observed | Verification |
 | --- | ---: | ---: | --- |
-| `stored_byte` | 42 | **To verify** | Memory panel screenshot needed |
-| `stored_word` | 4660 | **To verify** | Memory panel screenshot needed |
-| `stored_dword` | 305419896 | **To verify** | Memory panel screenshot needed |
-| `stored_qword` | `0x1122334455667788` | **To verify** | Memory panel screenshot needed |
-| `stored_first` | 125 | **To verify** | `r8 = 125`; memory copy still to verify |
-| `stored_second` | 8 | **To verify** | `r9 = 8`; memory copy still to verify |
+| `stored_byte` | 42 | 42 | SASM memory panel and output |
+| `stored_word` | 4660 | 4660 | SASM memory panel and output |
+| `stored_dword` | 305419896 | 305419896 | SASM memory panel and output |
+| `stored_qword` | `0x1122334455667788` | `0x1122334455667788` | SASM memory panel and output |
+| `stored_first` | 125 | 125 | `r8 = 125`; SASM memory panel and output |
+| `stored_second` | 8 | 8 | `r9 = 8`; SASM memory panel and output |
 | `sum_result` | 133 | 133 | SASM memory panel and output |
 | `sub_result` | 117 | 117 | SASM memory panel and output |
 | `mul_result` | 1000 | 1000 | SASM memory panel and output |
@@ -61,6 +61,8 @@ The debugger stopped before the final `xor eax, eax`. The screenshots show `r8 =
 ![Arithmetic results and registers](docs/registers-results.png)
 
 ![Input registers after the calculations](docs/registers-inputs.png)
+
+![Result in memory addition](docs/memory-results-addition.png)
 
 ## E. How to assemble, run and inspect
 
