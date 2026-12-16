@@ -54,15 +54,15 @@ The program loads small values with `movzx`, the doubleword with `mov eax, ...`,
 
 The debugger stopped before the final `xor eax, eax`. The screenshots show `r8 = 125`, `r9 = 8`, `rdx = 5`, `rax = -29`, and the six results in the memory panel and output. The source values and their stored copies still need direct inspection in the memory panel.
 
-![First five arithmetic results in memory](docs/memory-results-top.png)
+![First five arithmetic results in memory](docs/screenshots/memory-results-top.png)
 
-![Result in memory](docs/memory-results-bottom.png)
+![Result in memory](docs/screenshots/memory-results-bottom.png)
 
-![Arithmetic results and registers](docs/registers-results.png)
+![Arithmetic results and registers](docs/screenshots/registers-results.png)
 
-![Input registers after the calculations](docs/registers-inputs.png)
+![Input registers after the calculations](docs/screenshots/registers-inputs.png)
 
-![Result in memory addition](docs/memory-results-addition.png)
+![Result in memory addition](docs/screenshots/memory-results-addition.png)
 
 ## E. How to assemble, run and inspect
 
